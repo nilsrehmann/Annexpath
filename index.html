@@ -1,10 +1,56 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="EU GMP Annex 1 gap analysis for sterile manufacturing facilities. Independent audits, prioritized remediation roadmaps, and audit-readiness tools by Nils Rehmann." />
-<title>AnnexPath Consulting — EU GMP Annex 1 Gap Analysis</title>
+<meta name="description" content="EU GMP Annex 1 gap analysis and sterile manufacturing compliance consulting in Canada. Independent Annex 1 audits, contamination control strategy (CCS) reviews, and prioritized remediation roadmaps by a 20-year industry veteran. Fixed fee, 3-week turnaround." />
+<title>EU GMP Annex 1 Gap Analysis &amp; Sterile Compliance Consulting Canada | AseptiGap</title>
+<link rel="canonical" href="https://aseptigap.ca/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="AseptiGap Consulting" />
+<meta property="og:title" content="Know your Annex 1 gaps before the inspector does | AseptiGap Consulting" />
+<meta property="og:description" content="Independent EU GMP Annex 1 gap analysis for sterile manufacturing facilities. Fixed-fee audits with a prioritized remediation roadmap. Canada &amp; Europe." />
+<meta property="og:url" content="https://aseptigap.ca/" />
+<meta property="og:image" content="https://aseptigap.ca/hero.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="EU GMP Annex 1 Gap Analysis | AseptiGap Consulting" />
+<meta name="twitter:description" content="Independent sterile manufacturing compliance audits with a prioritized remediation roadmap. Fixed fee, 3 weeks." />
+<meta name="twitter:image" content="https://aseptigap.ca/hero.jpg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "AseptiGap Consulting",
+  "url": "https://aseptigap.ca/",
+  "description": "Independent EU GMP Annex 1 gap analysis, contamination control strategy reviews, and sterile manufacturing compliance consulting.",
+  "areaServed": ["Canada", "Europe"],
+  "address": { "@type": "PostalAddress", "addressRegion": "PE", "addressCountry": "CA" },
+  "founder": { "@type": "Person", "name": "Nils Rehmann", "jobTitle": "Principal Consultant" },
+  "knowsAbout": ["EU GMP Annex 1", "Sterile manufacturing", "Contamination Control Strategy", "Aseptic processing", "Cleanroom qualification", "ISO 14644", "CQV", "Gap analysis", "GMP compliance"],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "EU GMP Annex 1 Gap Analysis" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Contamination Control Strategy (CCS) Review" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sterile Manufacturing Audit Readiness Assessment" } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is an EU GMP Annex 1 gap analysis?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A structured assessment comparing your sterile manufacturing operations and documentation against every requirement of EU GMP Annex 1. Findings are classified by severity and delivered as a prioritized remediation roadmap." } },
+    { "@type": "Question", "name": "Who needs an Annex 1 gap assessment?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Any facility doing aseptic processing or sterile manufacturing, including sterile fill-finish, biologics, sterile API, and hospital pharmacy compounding, especially sites facing an EU, PIC/S, or Health Canada inspection." } },
+    { "@type": "Question", "name": "What is a Contamination Control Strategy (CCS)?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The documented strategy Annex 1 requires, showing how facility, equipment, processes, and people collectively control contamination risk. AseptiGap reviews your CCS against current inspection expectations." } },
+    { "@type": "Question", "name": "How long does an Annex 1 gap analysis take?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Typically three weeks from scoping to final report: document review, a gap audit using a 275+ point checklist, and a written report with prioritized findings." } }
+  ]
+}
+</script>
 <style>
   :root{
     --ink:#0f172a; --muted:#3f5068; --line:#c9d9ea; --bg:#e9f2fa; --soft:#dfeaf6;
@@ -29,6 +75,10 @@
 
   /* Hero */
   .hero{padding:96px 0 84px; background:linear-gradient(180deg,#cfe3f5 0%, #e9f2fa 100%);}
+  .hero-grid{display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center;}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;}}
+  .hero-img{width:100%; border-radius:var(--radius); box-shadow:0 10px 30px rgba(15,55,95,0.18);
+    display:block; aspect-ratio:4/3; object-fit:cover;}
   .hero p.lede{margin:20px 0 32px;}
   .btn{display:inline-block; padding:14px 30px; border-radius:10px; font-weight:600;
     text-decoration:none; font-size:16px; transition:transform .12s ease;}
@@ -64,6 +114,8 @@
   /* About */
   .about{background:var(--soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
   .about-grid{display:grid; grid-template-columns:1.4fr 1fr; gap:48px; align-items:start;}
+  .section-img{width:100%; border-radius:var(--radius); box-shadow:0 10px 30px rgba(15,55,95,0.18);
+    display:block; margin-bottom:32px; aspect-ratio:16/9; object-fit:cover;}
   @media(max-width:820px){.about-grid{grid-template-columns:1fr;}}
   .factbox{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:26px; box-shadow:0 1px 3px rgba(15,55,95,0.08);}
   .factbox div{padding:10px 0; border-bottom:1px solid var(--line); font-size:15.5px;}
@@ -90,6 +142,8 @@
 
 <header class="hero">
   <div class="wrap">
+    <div class="hero-grid">
+    <div>
     <span class="eyebrow">EU GMP Annex 1 · Sterile Manufacturing</span>
     <h1>Know your Annex&nbsp;1 gaps<br />before the inspector does.</h1>
     <p class="lede">Independent gap analysis for sterile manufacturing facilities: a structured audit against EU GMP Annex&nbsp;1, a prioritized remediation roadmap, and the tools to stay audit-ready year-round.</p>
@@ -100,12 +154,15 @@
       <div><strong>Remote + on-site</strong>to fit your schedule</div>
       <div><strong>Fixed fee</strong>agreed up front</div>
     </div>
+    </div>
+    <div><img class="hero-img" src="hero.jpg" alt="Sterile vials moving along the conveyor inside a robotic aseptic filling isolator" /></div>
+    </div>
   </div>
 </header>
 
 <section class="problem">
   <div class="wrap">
-    <h2>Annex 1 is no longer a paperwork exercise</h2>
+    <h2>Sterile manufacturing compliance is no longer a paperwork exercise</h2>
     <p class="lede">Since the revised Annex 1 took effect in August 2023, inspectors expect a documented Contamination Control Strategy, qualified environmental monitoring, and demonstrable aseptic process control — not good intentions. Many facilities still don't know where they stand.</p>
     <div class="grid3">
       <div class="card"><h3>You can't fix what you haven't measured</h3><p>Internal teams are close to their own processes. An independent, structured gap assessment gives you an unfiltered picture against all 275+ requirements of Annex 1.</p></div>
@@ -130,7 +187,8 @@
 
 <section>
   <div class="wrap">
-    <h2>What you receive</h2>
+    <h2>What your Annex 1 gap assessment includes</h2>
+    <img class="section-img" src="isolator.jpg" alt="Close-up of sterile glass vials in a robotic aseptic filling line" style="max-width:640px" />
     <ul class="checklist">
       <li>Complete gap assessment against every clause of EU GMP Annex 1</li>
       <li>Findings classified by severity: critical, major, minor, observation</li>
@@ -144,18 +202,33 @@
 
 <section class="about" id="about">
   <div class="wrap">
-    <h2>Who's behind AnnexPath</h2>
+    <h2>Who's behind AseptiGap</h2>
     <div class="about-grid">
       <div>
         <p class="lede" style="color:var(--ink)">Nils Rehmann has spent 20+ years across regulated industries — from analytical laboratory work and regulated consumer goods to sterile pharmaceutical manufacturing. Starting as an analytical chemist, he moved through formulation, then commissioning and qualification of robotic isolators, before leading the sterile fill-finish department at a Health Canada–regulated mRNA vaccine production facility.</p>
         <p style="margin-top:16px">Along the way he has worked to ISO 17025, ISO 13485, and ISO 14644, and knows cleanrooms from the inside out: commissioning them, qualifying them, and keeping them compliant. As the primary audit contact on the production side — auditee and auditor — he knows exactly where the findings come from and what an inspector needs to see.</p>
       </div>
       <div class="factbox">
+        <img src="audit.jpg" alt="Quality assurance auditor inspecting a pharmaceutical cleanroom corridor" style="width:100%; border-radius:10px; margin-bottom:18px; aspect-ratio:4/3; object-fit:cover;" />
         <div><b>20+</b>years across regulated industries</div>
         <div><b>mRNA vaccines</b>sterile fill-finish department lead</div>
         <div><b>ISO 14644</b>cleanroom commissioning &amp; qualification</div>
         <div><b>PhD</b>analytical chemistry</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="faq">
+  <div class="wrap">
+    <h2>Annex 1 gap analysis: frequently asked questions</h2>
+    <div class="grid3">
+      <div class="card"><h3>What is an Annex 1 gap analysis?</h3><p>A structured assessment comparing your sterile manufacturing operations and documentation against every requirement of EU GMP Annex 1 (the sterile medicinal products rule). Findings are classified by severity and delivered as a prioritized remediation roadmap.</p></div>
+      <div class="card"><h3>Who needs an Annex 1 gap assessment?</h3><p>Any facility doing aseptic processing or sterile manufacturing: sterile fill-finish, biologics and sterile API, hospital pharmacy compounding, and any site facing an EU, PIC/S, or Health Canada inspection covering Annex 1 expectations.</p></div>
+      <div class="card"><h3>What is a Contamination Control Strategy (CCS)?</h3><p>The documented, holistic strategy Annex 1 now requires: how your facility, equipment, processes, and people collectively control contamination risk. Inspectors ask for it first. We review yours against current expectations and tell you where it's weak.</p></div>
+      <div class="card"><h3>How long does a gap analysis take?</h3><p>Typically three weeks from scoping to final report: document review, an on-site or remote gap audit using a 275+ point checklist, and a written report with prioritized findings.</p></div>
+      <div class="card"><h3>How much does it cost?</h3><p>A fixed fee agreed up front after a free 30-minute scoping call, so there are no open-ended consulting surprises. Request a quote below and you'll have a proposal within 48 hours.</p></div>
+      <div class="card"><h3>Do you work remotely or on-site?</h3><p>Both. Document review and CCS assessment are done remotely; the gap audit walks your floor in person. We serve clients across Canada and Europe, from PEI to Germany.</p></div>
     </div>
   </div>
 </section>
@@ -192,7 +265,7 @@
 
 <footer>
   <div class="wrap">
-    <div>© 2026 AnnexPath Consulting · PEI, Canada · serving clients remotely and on-site across Canada and Europe</div>
+    <div>© 2026 AseptiGap Consulting · PEI, Canada · serving clients remotely and on-site across Canada and Europe</div>
     <div>EU GMP Annex 1 · FDA 483 remediation · CQV</div>
   </div>
 </footer>
