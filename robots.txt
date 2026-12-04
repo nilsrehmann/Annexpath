@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aseptigap.ca/sitemap.xml
